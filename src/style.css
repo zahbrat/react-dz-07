@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+html{
+  font-family: ui-sans-serif, system-ui, sans-serif,"Noto Color Emoji";
+  background-image: url(./images/bg.webp);
+  background-size: 30rem;
+}
